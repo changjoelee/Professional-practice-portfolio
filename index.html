@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Practice Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="nav">
+        <a href="#hero" class="logo">MP</a>
+        <button class="nav__toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="sun" aria-hidden="true">☀️</span>
+          <span class="moon" aria-hidden="true">🌙</span>
+        </button>
+        <div class="nav__links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Morgan Patel</h1>
+          <p class="intro">
+            A product-focused developer who blends design intuition with
+            technical precision to craft immersive digital experiences.
+          </p>
+          <div class="cta-group">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn ghost" href="#contact">Let's collaborate</a>
+          </div>
+          <dl class="metrics" aria-label="Key highlights">
+            <div>
+              <dt>5+</dt>
+              <dd>Years crafting human-centered products</dd>
+            </div>
+            <div>
+              <dt>28</dt>
+              <dd>Shipped cross-functional releases</dd>
+            </div>
+            <div>
+              <dt>12</dt>
+              <dd>Talks & workshops delivered</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="orbital"></div>
+          <img src="assets/avatar.svg" alt="" />
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">Profile</p>
+          <h2>Design-minded engineer turning concepts into clarity</h2>
+        </div>
+        <div class="about__grid">
+          <article>
+            <h3>What drives me</h3>
+            <p>
+              I bring ideas to life through thoughtful prototyping, quick
+              iteration, and inclusive collaboration. My work bridges the gap
+              between strategy and implementation so teams can ship with
+              confidence.
+            </p>
+          </article>
+          <article>
+            <h3>How I work</h3>
+            <ul>
+              <li>Research-first approach grounded in user value</li>
+              <li>Systems thinking to maintain consistency at scale</li>
+              <li>Rapid experimentation with measurable outcomes</li>
+              <li>Mentoring teams to grow craft and autonomy</li>
+            </ul>
+          </article>
+          <article class="spotlight">
+            <h3>Current focus</h3>
+            <p>
+              Exploring narrative-driven product tours and adaptive design
+              systems for data-heavy SaaS platforms.
+            </p>
+            <a class="text-link" href="#projects">See relevant work →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills" aria-label="Skills">
+        <div class="section-heading">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Hybrid skill set across strategy, design, and engineering</h2>
+        </div>
+        <div class="skill-capsules" role="list">
+          <button class="skill" data-skill="Product Strategy">
+            <span>Product Strategy</span>
+            <span class="progress" aria-hidden="true"></span>
+          </button>
+          <button class="skill" data-skill="UX Architecture">
+            <span>UX Architecture</span>
+            <span class="progress" aria-hidden="true"></span>
+          </button>
+          <button class="skill" data-skill="Design Systems">
+            <span>Design Systems</span>
+            <span class="progress" aria-hidden="true"></span>
+          </button>
+          <button class="skill" data-skill="Frontend Engineering">
+            <span>Frontend Engineering</span>
+            <span class="progress" aria-hidden="true"></span>
+          </button>
+          <button class="skill" data-skill="Facilitation">
+            <span>Facilitation</span>
+            <span class="progress" aria-hidden="true"></span>
+          </button>
+        </div>
+        <p class="skill-caption" id="skillCaption">
+          Hover to explore the depth of each capability.
+        </p>
+      </section>
+
+      <section class="experience" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Moments that shaped my craft</h2>
+        </div>
+        <div class="timeline" aria-label="Professional timeline">
+          <article class="timeline__item">
+            <div class="timeline__meta">
+              <span class="timeline__period">2022 — Present</span>
+              <span class="timeline__company">Northstar Labs</span>
+            </div>
+            <div class="timeline__content">
+              <h3>Lead Product Engineer</h3>
+              <p>
+                Spearheaded a modular design system powering three enterprise
+                suites and uplifted conversion by 28% through narrative product
+                onboarding.
+              </p>
+              <ul>
+                <li>Aligned PM, design, and engineering with shared rituals</li>
+                <li>Delivered design token pipeline across web & mobile</li>
+                <li>Coached designers to prototype with production-ready code</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <div class="timeline__meta">
+              <span class="timeline__period">2019 — 2022</span>
+              <span class="timeline__company">Signal & Field</span>
+            </div>
+            <div class="timeline__content">
+              <h3>Senior Product Designer</h3>
+              <p>
+                Led cross-functional discovery that redefined information flows
+                for critical workflows and reduced decision time by 40%.
+              </p>
+              <ul>
+                <li>Mapped service blueprints spanning five departments</li>
+                <li>Launched adaptive dashboards with live data states</li>
+                <li>Hosted quarterly design sprints to accelerate roadmap bets</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <div class="timeline__meta">
+              <span class="timeline__period">2016 — 2019</span>
+              <span class="timeline__company">Freelance</span>
+            </div>
+            <div class="timeline__content">
+              <h3>Experience Designer & Developer</h3>
+              <p>
+                Partnered with early-stage founders to build proof-of-concept
+                experiences, bridging the gap between pitch and product.
+              </p>
+              <ul>
+                <li>Delivered brand systems for eight venture-backed startups</li>
+                <li>Developed real-time analytics prototypes with React</li>
+                <li>Facilitated co-creation workshops with diverse teams</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>Interactive case studies with measurable outcomes</h2>
+        </div>
+        <div class="project-filters" role="toolbar" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web apps</button>
+          <button class="filter-btn" data-filter="data">Data</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-card__inner">
+              <h3>Atlas Command Center</h3>
+              <p>
+                Reimagined mission control with immersive telemetry, resulting in
+                a 2x faster incident response window for operators.
+              </p>
+              <span class="project-tag">Web app</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="data">
+            <div class="project-card__inner">
+              <h3>Pulse Health Insights</h3>
+              <p>
+                Crafted data narratives from disparate sources to uncover trends
+                that improved patient outcomes by 18% for partner hospitals.
+              </p>
+              <span class="project-tag">Data</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="mobile">
+            <div class="project-card__inner">
+              <h3>Waypoint Navigator</h3>
+              <p>
+                Delivered a companion mobile experience with adaptive layouts
+                and offline-first architecture for field teams.
+              </p>
+              <span class="project-tag">Mobile</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-card__inner">
+              <h3>Beacon Service Portal</h3>
+              <p>
+                Unified fragmented service touchpoints into a cohesive journey
+                that boosted customer NPS by 24 points.
+              </p>
+              <span class="project-tag">Web app</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="data">
+            <div class="project-card__inner">
+              <h3>Spectrum Intelligence Hub</h3>
+              <p>
+                Built real-time forecasting visualizations with customizable
+                scenarios for executive planning.
+              </p>
+              <span class="project-tag">Data</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="mobile">
+            <div class="project-card__inner">
+              <h3>FieldLink Companion</h3>
+              <p>
+                Introduced motion-assisted interactions to streamline complex
+                inspection workflows for mobile technicians.
+              </p>
+              <span class="project-tag">Mobile</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Collaborate</p>
+          <h2>Let’s build the next defining experience together</h2>
+        </div>
+        <form class="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+            />
+          </div>
+          <div class="field full">
+            <label for="message">Project vision</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Share what impact you're aiming for"
+            ></textarea>
+          </div>
+          <button class="btn primary" type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Morgan Patel. Crafted with curiosity.</p>
+      <div class="footer-links">
+        <a href="mailto:morgan@example.com">Email</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer"
+          >LinkedIn</a
+        >
+        <a href="https://www.github.com" target="_blank" rel="noreferrer"
+          >GitHub</a
+        >
+      </div>
+    </footer>
+
+    <script src="scripts/main.js" defer></script>
+  </body>
+</html>
